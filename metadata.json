@@ -1,0 +1,6 @@
+{
+  "name": "Seri",
+  "description": "Seri Luxury Print-on-Demand: پلتفرم اختصاصی چاپ لوکس محصولات پوشاک، عطر، لوازم تحریر و دکوراتیو",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
